@@ -159,8 +159,8 @@ The final BERT model is served through a FastAPI application.
 Clone the repository:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/YOUR_REPOSITORY.git
-cd YOUR_REPOSITORY
+git clone https://github.com/VIJAYAKRISHNATELA/Bias-Aware-Occupation-Classification.git
+cd Bias-Aware-Occupation-Classification
 ```
 
 Create and activate a virtual environment.
