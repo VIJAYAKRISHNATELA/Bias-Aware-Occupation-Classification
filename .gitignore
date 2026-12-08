@@ -1,0 +1,17 @@
+.venv/
+venv/
+
+__pycache__/
+*.py[cod]
+
+.env
+.env.*
+
+.ipynb_checkpoints/
+
+data/processed/*.parquet
+
+models/bert_best_model/
+
+*.log
+.DS_Store
